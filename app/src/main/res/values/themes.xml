@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ElectricityBillEstimator" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primaryDark</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:statusBarColor">@color/primaryDark</item>
+    </style>
+</resources>
