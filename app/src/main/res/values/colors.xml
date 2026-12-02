@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="primary">#00695C</color>
-    <color name="primaryDark">#004D40</color>
-    <color name="accent">#FFB300</color>
+    <color name="primary">#FFC107</color>
+    <color name="primaryDark">#FFA000</color>
+    <color name="accent">#212121</color>
+    <color name="background">#FFF8E1</color>
+    <color name="card">#FFFFFF</color>
     <color name="white">#FFFFFF</color>
     <color name="textDark">#212121</color>
-    <color name="background">#E0F2F1</color>
+    <color name="textMuted">#6D5A1E</color>
+    <color name="danger">#C62828</color>
 </resources>
